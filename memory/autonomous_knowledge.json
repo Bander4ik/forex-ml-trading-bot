@@ -1,0 +1,1723 @@
+{
+  "knowledge": {
+    "AUDUSD=X_1h_10": {
+      "experiments": 29,
+      "pending_verifications": 29,
+      "total_quality": 1750,
+      "avg_quality": 76.08695652173913,
+      "verified": 23
+    },
+    "AUDUSD=X_5m_60": {
+      "experiments": 12,
+      "pending_verifications": 12,
+      "total_quality": 960,
+      "avg_quality": 80.0,
+      "verified": 12
+    },
+    "GBPUSD=X_5m_60": {
+      "experiments": 7,
+      "pending_verifications": 7,
+      "total_quality": 550,
+      "avg_quality": 78.57142857142857,
+      "verified": 7
+    },
+    "USDCAD=X_5m_5": {
+      "experiments": 21,
+      "pending_verifications": 21,
+      "total_quality": 1500,
+      "avg_quality": 75.0,
+      "verified": 20
+    },
+    "EURUSD=X_5m_60": {
+      "experiments": 190,
+      "pending_verifications": 190,
+      "total_quality": 13360,
+      "avg_quality": 70.3157894736842,
+      "verified": 190
+    },
+    "EURUSD=X_1h_30": {
+      "experiments": 46,
+      "pending_verifications": 46,
+      "total_quality": 2880,
+      "avg_quality": 62.608695652173914,
+      "verified": 46
+    },
+    "EURUSD=X_1h_15": {
+      "experiments": 16,
+      "pending_verifications": 16,
+      "total_quality": 1050,
+      "avg_quality": 65.625,
+      "verified": 16
+    },
+    "GBPUSD=X_1h_5": {
+      "experiments": 12,
+      "pending_verifications": 12,
+      "total_quality": 750,
+      "avg_quality": 68.18181818181819,
+      "verified": 11
+    },
+    "USDJPY=X_15m_15": {
+      "experiments": 37,
+      "pending_verifications": 37,
+      "total_quality": 3110,
+      "avg_quality": 84.05405405405405,
+      "verified": 37
+    },
+    "GBPUSD=X_1h_15": {
+      "experiments": 10,
+      "pending_verifications": 10,
+      "total_quality": 780,
+      "avg_quality": 78.0,
+      "verified": 10
+    },
+    "USDCAD=X_5m_15": {
+      "experiments": 8,
+      "pending_verifications": 8,
+      "total_quality": 600,
+      "avg_quality": 75.0,
+      "verified": 8
+    },
+    "USDCAD=X_1m_15": {
+      "experiments": 104,
+      "pending_verifications": 104,
+      "total_quality": 8450,
+      "avg_quality": 81.25,
+      "verified": 104
+    },
+    "USDJPY=X_15m_5": {
+      "experiments": 8,
+      "pending_verifications": 8,
+      "total_quality": 550,
+      "avg_quality": 68.75,
+      "verified": 8
+    },
+    "EURUSD=X_1m_30": {
+      "experiments": 20,
+      "pending_verifications": 20,
+      "total_quality": 1370,
+      "avg_quality": 68.5,
+      "verified": 20
+    },
+    "AUDUSD=X_15m_5": {
+      "experiments": 56,
+      "pending_verifications": 56,
+      "total_quality": 3500,
+      "avg_quality": 62.5,
+      "verified": 56
+    },
+    "AUDUSD=X_1h_15": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 1350,
+      "avg_quality": 79.41176470588235,
+      "verified": 17
+    },
+    "USDCAD=X_1m_60": {
+      "experiments": 67,
+      "pending_verifications": 67,
+      "total_quality": 4350,
+      "avg_quality": 66.92307692307692,
+      "verified": 65
+    },
+    "USDCAD=X_1h_10": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 900,
+      "avg_quality": 81.81818181818181,
+      "verified": 11
+    },
+    "USDJPY=X_1h_30": {
+      "experiments": 52,
+      "pending_verifications": 52,
+      "total_quality": 2080,
+      "avg_quality": 40.0,
+      "verified": 52
+    },
+    "USDJPY=X_1m_60": {
+      "experiments": 28,
+      "pending_verifications": 28,
+      "total_quality": 710,
+      "avg_quality": 26.296296296296298,
+      "verified": 27
+    },
+    "GBPUSD=X_1h_60": {
+      "experiments": 250,
+      "pending_verifications": 250,
+      "total_quality": 13230,
+      "avg_quality": 52.92,
+      "verified": 250
+    },
+    "USDJPY=X_15m_10": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 790,
+      "avg_quality": 71.81818181818181,
+      "verified": 11
+    },
+    "AUDUSD=X_1m_30": {
+      "experiments": 31,
+      "pending_verifications": 31,
+      "total_quality": 1880,
+      "avg_quality": 62.666666666666664,
+      "verified": 30
+    },
+    "EURUSD=X_15m_5": {
+      "experiments": 65,
+      "pending_verifications": 65,
+      "total_quality": 5440,
+      "avg_quality": 83.6923076923077,
+      "verified": 65
+    },
+    "USDCAD=X_1h_15": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 900,
+      "avg_quality": 81.81818181818181,
+      "verified": 11
+    },
+    "GBPUSD=X_15m_15": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 540,
+      "avg_quality": 60.0,
+      "verified": 9
+    },
+    "EURUSD=X_5m_30": {
+      "experiments": 10,
+      "pending_verifications": 10,
+      "total_quality": 830,
+      "avg_quality": 83.0,
+      "verified": 10
+    },
+    "GBPUSD=X_5m_10": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 800,
+      "avg_quality": 72.72727272727273,
+      "verified": 11
+    },
+    "USDCAD=X_1h_60": {
+      "experiments": 43,
+      "pending_verifications": 43,
+      "total_quality": 3480,
+      "avg_quality": 80.93023255813954,
+      "verified": 43
+    },
+    "EURUSD=X_1m_10": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 600,
+      "avg_quality": 66.66666666666667,
+      "verified": 9
+    },
+    "USDCAD=X_1m_5": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 550,
+      "avg_quality": 61.111111111111114,
+      "verified": 9
+    },
+    "USDJPY=X_15m_60": {
+      "experiments": 10,
+      "pending_verifications": 10,
+      "total_quality": 380,
+      "avg_quality": 38.0,
+      "verified": 10
+    },
+    "GBPUSD=X_1m_10": {
+      "experiments": 35,
+      "pending_verifications": 35,
+      "total_quality": 2800,
+      "avg_quality": 80.0,
+      "verified": 35
+    },
+    "GBPUSD=X_15m_30": {
+      "experiments": 13,
+      "pending_verifications": 13,
+      "total_quality": 960,
+      "avg_quality": 73.84615384615384,
+      "verified": 13
+    },
+    "USDJPY=X_5m_15": {
+      "experiments": 13,
+      "pending_verifications": 13,
+      "total_quality": 850,
+      "avg_quality": 65.38461538461539,
+      "verified": 13
+    },
+    "USDJPY=X_1m_15": {
+      "experiments": 10,
+      "pending_verifications": 10,
+      "total_quality": 580,
+      "avg_quality": 58.0,
+      "verified": 10
+    },
+    "USDJPY=X_5m_30": {
+      "experiments": 6,
+      "pending_verifications": 6,
+      "total_quality": 370,
+      "avg_quality": 61.666666666666664,
+      "verified": 6
+    },
+    "USDJPY=X_1h_5": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 710,
+      "avg_quality": 64.54545454545455,
+      "verified": 11
+    },
+    "GBPUSD=X_1h_30": {
+      "experiments": 12,
+      "pending_verifications": 12,
+      "total_quality": 720,
+      "avg_quality": 60.0,
+      "verified": 12
+    },
+    "AUDUSD=X_1m_5": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 630,
+      "avg_quality": 70.0,
+      "verified": 9
+    },
+    "EURUSD=X_15m_60": {
+      "experiments": 42,
+      "pending_verifications": 42,
+      "total_quality": 3430,
+      "avg_quality": 81.66666666666667,
+      "verified": 42
+    },
+    "GBPUSD=X_1h_10": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 1100,
+      "avg_quality": 73.33333333333333,
+      "verified": 15
+    },
+    "USDCAD=X_15m_30": {
+      "experiments": 8,
+      "pending_verifications": 8,
+      "total_quality": 550,
+      "avg_quality": 68.75,
+      "verified": 8
+    },
+    "USDJPY=X_1m_30": {
+      "experiments": 29,
+      "pending_verifications": 29,
+      "total_quality": 880,
+      "avg_quality": 30.344827586206897,
+      "verified": 29
+    },
+    "USDCAD=X_15m_60": {
+      "experiments": 186,
+      "pending_verifications": 186,
+      "total_quality": 14200,
+      "avg_quality": 87.11656441717791,
+      "verified": 163
+    },
+    "EURUSD=X_1h_10": {
+      "experiments": 12,
+      "pending_verifications": 12,
+      "total_quality": 1000,
+      "avg_quality": 83.33333333333333,
+      "verified": 12
+    },
+    "GBPUSD=X_1m_15": {
+      "experiments": 8,
+      "pending_verifications": 8,
+      "total_quality": 530,
+      "avg_quality": 66.25,
+      "verified": 8
+    },
+    "GBPUSD=X_5m_5": {
+      "experiments": 5,
+      "pending_verifications": 5,
+      "total_quality": 360,
+      "avg_quality": 72.0,
+      "verified": 5
+    },
+    "AUDUSD=X_1h_60": {
+      "experiments": 58,
+      "pending_verifications": 58,
+      "total_quality": 4690,
+      "avg_quality": 80.86206896551724,
+      "verified": 58
+    },
+    "GBPUSD=X_5m_15": {
+      "experiments": 21,
+      "pending_verifications": 21,
+      "total_quality": 1130,
+      "avg_quality": 53.80952380952381,
+      "verified": 21
+    },
+    "USDCAD=X_15m_10": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 650,
+      "avg_quality": 72.22222222222223,
+      "verified": 9
+    },
+    "EURUSD=X_15m_15": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 600,
+      "avg_quality": 66.66666666666667,
+      "verified": 9
+    },
+    "EURUSD=X_1m_15": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 1200,
+      "avg_quality": 80.0,
+      "verified": 15
+    },
+    "AUDUSD=X_1m_10": {
+      "experiments": 14,
+      "pending_verifications": 14,
+      "total_quality": 1150,
+      "avg_quality": 82.14285714285714,
+      "verified": 14
+    },
+    "EURUSD=X_1m_60": {
+      "experiments": 33,
+      "pending_verifications": 33,
+      "total_quality": 2390,
+      "avg_quality": 74.6875,
+      "verified": 32
+    },
+    "AUDUSD=X_5m_15": {
+      "experiments": 67,
+      "pending_verifications": 67,
+      "total_quality": 4930,
+      "avg_quality": 73.58208955223881,
+      "verified": 67
+    },
+    "GBPUSD=X_15m_5": {
+      "experiments": 10,
+      "pending_verifications": 10,
+      "total_quality": 680,
+      "avg_quality": 68.0,
+      "verified": 10
+    },
+    "USDJPY=X_5m_5": {
+      "experiments": 8,
+      "pending_verifications": 8,
+      "total_quality": 410,
+      "avg_quality": 51.25,
+      "verified": 8
+    },
+    "AUDUSD=X_5m_10": {
+      "experiments": 20,
+      "pending_verifications": 20,
+      "total_quality": 1600,
+      "avg_quality": 80.0,
+      "verified": 20
+    },
+    "USDJPY=X_1m_5": {
+      "experiments": 10,
+      "pending_verifications": 10,
+      "total_quality": 350,
+      "avg_quality": 35.0,
+      "verified": 10
+    },
+    "AUDUSD=X_5m_5": {
+      "experiments": 8,
+      "pending_verifications": 8,
+      "total_quality": 650,
+      "avg_quality": 81.25,
+      "verified": 8
+    },
+    "GBPUSD=X_15m_10": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 560,
+      "avg_quality": 50.90909090909091,
+      "verified": 11
+    },
+    "USDCAD=X_5m_10": {
+      "experiments": 10,
+      "pending_verifications": 10,
+      "total_quality": 800,
+      "avg_quality": 80.0,
+      "verified": 10
+    },
+    "EURUSD=X_5m_15": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 650,
+      "avg_quality": 72.22222222222223,
+      "verified": 9
+    },
+    "USDJPY=X_1h_60": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 430,
+      "avg_quality": 47.77777777777778,
+      "verified": 9
+    },
+    "GBPUSD=X_1m_60": {
+      "experiments": 95,
+      "pending_verifications": 95,
+      "total_quality": 6240,
+      "avg_quality": 67.82608695652173,
+      "verified": 92
+    },
+    "AUDUSD=X_1m_15": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 700,
+      "avg_quality": 77.77777777777777,
+      "verified": 9
+    },
+    "USDCAD=X_5m_60": {
+      "experiments": 64,
+      "pending_verifications": 64,
+      "total_quality": 4780,
+      "avg_quality": 74.6875,
+      "verified": 64
+    },
+    "USDJPY=X_5m_60": {
+      "experiments": 7,
+      "pending_verifications": 7,
+      "total_quality": 340,
+      "avg_quality": 48.57142857142857,
+      "verified": 7
+    },
+    "EURUSD=X_1m_5": {
+      "experiments": 8,
+      "pending_verifications": 8,
+      "total_quality": 650,
+      "avg_quality": 81.25,
+      "verified": 8
+    },
+    "USDCAD=X_1h_30": {
+      "experiments": 43,
+      "pending_verifications": 43,
+      "total_quality": 3250,
+      "avg_quality": 75.5813953488372,
+      "verified": 43
+    },
+    "USDJPY=X_5m_10": {
+      "experiments": 8,
+      "pending_verifications": 8,
+      "total_quality": 360,
+      "avg_quality": 45.0,
+      "verified": 8
+    },
+    "AUDUSD=X_15m_30": {
+      "experiments": 12,
+      "pending_verifications": 12,
+      "total_quality": 790,
+      "avg_quality": 65.83333333333333,
+      "verified": 12
+    },
+    "USDCAD=X_15m_15": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 700,
+      "avg_quality": 77.77777777777777,
+      "verified": 9
+    },
+    "AUDUSD=X_1m_60": {
+      "experiments": 24,
+      "pending_verifications": 24,
+      "total_quality": 1400,
+      "avg_quality": 70.0,
+      "verified": 20
+    },
+    "EURUSD=X_5m_10": {
+      "experiments": 62,
+      "pending_verifications": 62,
+      "total_quality": 4950,
+      "avg_quality": 79.83870967741936,
+      "verified": 62
+    },
+    "USDCAD=X_1m_10": {
+      "experiments": 6,
+      "pending_verifications": 6,
+      "total_quality": 500,
+      "avg_quality": 83.33333333333333,
+      "verified": 6
+    },
+    "USDCAD=X_15m_5": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 1050,
+      "avg_quality": 70.0,
+      "verified": 15
+    },
+    "USDJPY=X_15m_30": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 270,
+      "avg_quality": 30.0,
+      "verified": 9
+    },
+    "AUDUSD=X_5m_30": {
+      "experiments": 8,
+      "pending_verifications": 8,
+      "total_quality": 630,
+      "avg_quality": 78.75,
+      "verified": 8
+    },
+    "GBPUSD=X_5m_30": {
+      "experiments": 14,
+      "pending_verifications": 14,
+      "total_quality": 1010,
+      "avg_quality": 72.14285714285714,
+      "verified": 14
+    },
+    "EURUSD=X_15m_30": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 730,
+      "avg_quality": 66.36363636363636,
+      "verified": 11
+    },
+    "AUDUSD=X_1h_30": {
+      "experiments": 13,
+      "pending_verifications": 13,
+      "total_quality": 780,
+      "avg_quality": 60.0,
+      "verified": 13
+    },
+    "USDCAD=X_5m_30": {
+      "experiments": 57,
+      "pending_verifications": 57,
+      "total_quality": 4600,
+      "avg_quality": 80.70175438596492,
+      "verified": 57
+    },
+    "USDCAD=X_1h_5": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 850,
+      "avg_quality": 77.27272727272727,
+      "verified": 11
+    },
+    "GBPUSD=X_1m_30": {
+      "experiments": 24,
+      "pending_verifications": 24,
+      "total_quality": 1600,
+      "avg_quality": 76.19047619047619,
+      "verified": 21
+    },
+    "EURUSD=X_1h_5": {
+      "experiments": 5,
+      "pending_verifications": 5,
+      "total_quality": 400,
+      "avg_quality": 80.0,
+      "verified": 5
+    },
+    "GBPUSD=X_1m_5": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 750,
+      "avg_quality": 83.33333333333333,
+      "verified": 9
+    },
+    "EURUSD=X_1h_60": {
+      "experiments": 4,
+      "pending_verifications": 4,
+      "total_quality": 230,
+      "avg_quality": 57.5,
+      "verified": 4
+    },
+    "EURUSD=X_5m_5": {
+      "experiments": 21,
+      "pending_verifications": 21,
+      "total_quality": 1720,
+      "avg_quality": 81.9047619047619,
+      "verified": 21
+    },
+    "USDCAD=X_1m_30": {
+      "experiments": 22,
+      "pending_verifications": 22,
+      "total_quality": 1400,
+      "avg_quality": 73.6842105263158,
+      "verified": 19
+    },
+    "USDJPY=X_1h_15": {
+      "experiments": 7,
+      "pending_verifications": 7,
+      "total_quality": 290,
+      "avg_quality": 41.42857142857143,
+      "verified": 7
+    },
+    "USDJPY=X_1m_10": {
+      "experiments": 8,
+      "pending_verifications": 8,
+      "total_quality": 310,
+      "avg_quality": 38.75,
+      "verified": 8
+    },
+    "USDJPY=X_1h_10": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 590,
+      "avg_quality": 65.55555555555556,
+      "verified": 9
+    },
+    "AUDUSD=X_15m_15": {
+      "experiments": 12,
+      "pending_verifications": 12,
+      "total_quality": 850,
+      "avg_quality": 70.83333333333333,
+      "verified": 12
+    },
+    "EURUSD=X_15m_10": {
+      "experiments": 8,
+      "pending_verifications": 8,
+      "total_quality": 600,
+      "avg_quality": 75.0,
+      "verified": 8
+    },
+    "AUDUSD=X_15m_10": {
+      "experiments": 18,
+      "pending_verifications": 18,
+      "total_quality": 1350,
+      "avg_quality": 75.0,
+      "verified": 18
+    },
+    "GBPUSD=X_15m_60": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 410,
+      "avg_quality": 45.55555555555556,
+      "verified": 9
+    },
+    "AUDUSD=X_15m_60": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 620,
+      "avg_quality": 68.88888888888889,
+      "verified": 9
+    },
+    "AUDUSD=X_1h_5": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 750,
+      "avg_quality": 68.18181818181819,
+      "verified": 11
+    },
+    "USDJPY=X_1m_34": {
+      "experiments": 13,
+      "pending_verifications": 13,
+      "total_quality": 70,
+      "avg_quality": 5.833333333333333,
+      "verified": 12
+    },
+    "AUDUSD=X_1m_39": {
+      "experiments": 48,
+      "pending_verifications": 48,
+      "total_quality": 3520,
+      "avg_quality": 73.33333333333333,
+      "verified": 48
+    },
+    "GBPUSD=X_1m_42": {
+      "experiments": 19,
+      "pending_verifications": 19,
+      "total_quality": 1230,
+      "avg_quality": 82.0,
+      "verified": 15
+    },
+    "USDJPY=X_1m_44": {
+      "experiments": 20,
+      "pending_verifications": 20,
+      "total_quality": 130,
+      "avg_quality": 7.647058823529412,
+      "verified": 17
+    },
+    "USDJPY=X_1m_36": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 230,
+      "avg_quality": 15.333333333333334,
+      "verified": 15
+    },
+    "GBPUSD=X_1m_58": {
+      "experiments": 26,
+      "pending_verifications": 26,
+      "total_quality": 1610,
+      "avg_quality": 70.0,
+      "verified": 23
+    },
+    "GBPUSD=X_1m_51": {
+      "experiments": 19,
+      "pending_verifications": 19,
+      "total_quality": 970,
+      "avg_quality": 60.625,
+      "verified": 16
+    },
+    "USDCAD=X_1m_47": {
+      "experiments": 26,
+      "pending_verifications": 26,
+      "total_quality": 1950,
+      "avg_quality": 78.0,
+      "verified": 25
+    },
+    "USDCAD=X_1m_54": {
+      "experiments": 40,
+      "pending_verifications": 40,
+      "total_quality": 2650,
+      "avg_quality": 71.62162162162163,
+      "verified": 37
+    },
+    "AUDUSD=X_1m_58": {
+      "experiments": 13,
+      "pending_verifications": 13,
+      "total_quality": 740,
+      "avg_quality": 61.666666666666664,
+      "verified": 12
+    },
+    "EURUSD=X_1m_59": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 610,
+      "avg_quality": 76.25,
+      "verified": 8
+    },
+    "GBPUSD=X_1m_54": {
+      "experiments": 10,
+      "pending_verifications": 10,
+      "total_quality": 420,
+      "avg_quality": 46.666666666666664,
+      "verified": 9
+    },
+    "USDJPY=X_1m_48": {
+      "experiments": 13,
+      "pending_verifications": 13,
+      "total_quality": 70,
+      "avg_quality": 6.363636363636363,
+      "verified": 11
+    },
+    "USDCAD=X_1m_51": {
+      "experiments": 62,
+      "pending_verifications": 62,
+      "total_quality": 4550,
+      "avg_quality": 74.59016393442623,
+      "verified": 61
+    },
+    "USDJPY=X_1m_43": {
+      "experiments": 20,
+      "pending_verifications": 20,
+      "total_quality": 150,
+      "avg_quality": 7.894736842105263,
+      "verified": 19
+    },
+    "AUDUSD=X_1m_54": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 940,
+      "avg_quality": 62.666666666666664,
+      "verified": 15
+    },
+    "AUDUSD=X_1m_38": {
+      "experiments": 18,
+      "pending_verifications": 18,
+      "total_quality": 1010,
+      "avg_quality": 63.125,
+      "verified": 16
+    },
+    "GBPUSD=X_1m_47": {
+      "experiments": 23,
+      "pending_verifications": 23,
+      "total_quality": 1850,
+      "avg_quality": 84.0909090909091,
+      "verified": 22
+    },
+    "USDJPY=X_1m_47": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 170,
+      "avg_quality": 15.454545454545455,
+      "verified": 11
+    },
+    "GBPUSD=X_1m_53": {
+      "experiments": 59,
+      "pending_verifications": 59,
+      "total_quality": 4350,
+      "avg_quality": 75.0,
+      "verified": 58
+    },
+    "USDCAD=X_1m_43": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 900,
+      "avg_quality": 69.23076923076923,
+      "verified": 13
+    },
+    "GBPUSD=X_1m_45": {
+      "experiments": 22,
+      "pending_verifications": 22,
+      "total_quality": 1470,
+      "avg_quality": 73.5,
+      "verified": 20
+    },
+    "GBPUSD=X_1m_32": {
+      "experiments": 12,
+      "pending_verifications": 12,
+      "total_quality": 750,
+      "avg_quality": 68.18181818181819,
+      "verified": 11
+    },
+    "USDJPY=X_1m_33": {
+      "experiments": 18,
+      "pending_verifications": 18,
+      "total_quality": 130,
+      "avg_quality": 8.125,
+      "verified": 16
+    },
+    "EURUSD=X_1m_52": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 1110,
+      "avg_quality": 65.29411764705883,
+      "verified": 17
+    },
+    "GBPUSD=X_1m_35": {
+      "experiments": 37,
+      "pending_verifications": 37,
+      "total_quality": 2590,
+      "avg_quality": 71.94444444444444,
+      "verified": 36
+    },
+    "GBPUSD=X_1m_52": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 940,
+      "avg_quality": 78.33333333333333,
+      "verified": 12
+    },
+    "AUDUSD=X_1m_59": {
+      "experiments": 42,
+      "pending_verifications": 42,
+      "total_quality": 2570,
+      "avg_quality": 71.38888888888889,
+      "verified": 36
+    },
+    "GBPUSD=X_1m_36": {
+      "experiments": 29,
+      "pending_verifications": 29,
+      "total_quality": 1720,
+      "avg_quality": 66.15384615384616,
+      "verified": 26
+    },
+    "USDCAD=X_1m_31": {
+      "experiments": 32,
+      "pending_verifications": 32,
+      "total_quality": 2300,
+      "avg_quality": 76.66666666666667,
+      "verified": 30
+    },
+    "USDCAD=X_1m_50": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 850,
+      "avg_quality": 65.38461538461539,
+      "verified": 13
+    },
+    "USDJPY=X_1m_40": {
+      "experiments": 19,
+      "pending_verifications": 19,
+      "total_quality": 170,
+      "avg_quality": 9.444444444444445,
+      "verified": 18
+    },
+    "EURUSD=X_1m_33": {
+      "experiments": 20,
+      "pending_verifications": 20,
+      "total_quality": 1330,
+      "avg_quality": 73.88888888888889,
+      "verified": 18
+    },
+    "USDJPY=X_1m_58": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 80,
+      "avg_quality": 4.705882352941177,
+      "verified": 17
+    },
+    "AUDUSD=X_1m_51": {
+      "experiments": 22,
+      "pending_verifications": 22,
+      "total_quality": 1290,
+      "avg_quality": 67.89473684210526,
+      "verified": 19
+    },
+    "USDJPY=X_1m_39": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 400,
+      "avg_quality": 30.76923076923077,
+      "verified": 13
+    },
+    "EURUSD=X_1m_55": {
+      "experiments": 73,
+      "pending_verifications": 73,
+      "total_quality": 4570,
+      "avg_quality": 62.602739726027394,
+      "verified": 73
+    },
+    "EURUSD=X_1m_53": {
+      "experiments": 22,
+      "pending_verifications": 22,
+      "total_quality": 1640,
+      "avg_quality": 74.54545454545455,
+      "verified": 22
+    },
+    "GBPUSD=X_1m_34": {
+      "experiments": 14,
+      "pending_verifications": 14,
+      "total_quality": 1080,
+      "avg_quality": 77.14285714285714,
+      "verified": 14
+    },
+    "USDCAD=X_1m_55": {
+      "experiments": 20,
+      "pending_verifications": 20,
+      "total_quality": 1400,
+      "avg_quality": 77.77777777777777,
+      "verified": 18
+    },
+    "AUDUSD=X_1m_48": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 680,
+      "avg_quality": 61.81818181818182,
+      "verified": 11
+    },
+    "USDCAD=X_1m_36": {
+      "experiments": 20,
+      "pending_verifications": 20,
+      "total_quality": 1300,
+      "avg_quality": 72.22222222222223,
+      "verified": 18
+    },
+    "EURUSD=X_1m_54": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 870,
+      "avg_quality": 66.92307692307692,
+      "verified": 13
+    },
+    "EURUSD=X_1m_41": {
+      "experiments": 21,
+      "pending_verifications": 21,
+      "total_quality": 1460,
+      "avg_quality": 73.0,
+      "verified": 20
+    },
+    "EURUSD=X_1m_36": {
+      "experiments": 22,
+      "pending_verifications": 22,
+      "total_quality": 1370,
+      "avg_quality": 76.11111111111111,
+      "verified": 18
+    },
+    "GBPUSD=X_1m_44": {
+      "experiments": 19,
+      "pending_verifications": 19,
+      "total_quality": 1240,
+      "avg_quality": 77.5,
+      "verified": 16
+    },
+    "EURUSD=X_1m_51": {
+      "experiments": 32,
+      "pending_verifications": 32,
+      "total_quality": 1510,
+      "avg_quality": 52.06896551724138,
+      "verified": 29
+    },
+    "AUDUSD=X_1m_40": {
+      "experiments": 18,
+      "pending_verifications": 18,
+      "total_quality": 780,
+      "avg_quality": 60.0,
+      "verified": 13
+    },
+    "USDJPY=X_1m_37": {
+      "experiments": 23,
+      "pending_verifications": 23,
+      "total_quality": 360,
+      "avg_quality": 17.142857142857142,
+      "verified": 21
+    },
+    "GBPUSD=X_1m_55": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 1160,
+      "avg_quality": 77.33333333333333,
+      "verified": 15
+    },
+    "AUDUSD=X_1m_34": {
+      "experiments": 13,
+      "pending_verifications": 13,
+      "total_quality": 760,
+      "avg_quality": 63.333333333333336,
+      "verified": 12
+    },
+    "GBPUSD=X_1m_40": {
+      "experiments": 61,
+      "pending_verifications": 61,
+      "total_quality": 2470,
+      "avg_quality": 85.17241379310344,
+      "verified": 29
+    },
+    "EURUSD=X_1m_39": {
+      "experiments": 29,
+      "pending_verifications": 29,
+      "total_quality": 1980,
+      "avg_quality": 68.27586206896552,
+      "verified": 29
+    },
+    "USDCAD=X_1m_49": {
+      "experiments": 28,
+      "pending_verifications": 28,
+      "total_quality": 1850,
+      "avg_quality": 74.0,
+      "verified": 25
+    },
+    "AUDUSD=X_1m_53": {
+      "experiments": 20,
+      "pending_verifications": 20,
+      "total_quality": 1260,
+      "avg_quality": 70.0,
+      "verified": 18
+    },
+    "USDJPY=X_1m_54": {
+      "experiments": 16,
+      "pending_verifications": 16,
+      "total_quality": 130,
+      "avg_quality": 8.666666666666666,
+      "verified": 15
+    },
+    "USDJPY=X_1m_46": {
+      "experiments": 18,
+      "pending_verifications": 18,
+      "total_quality": 220,
+      "avg_quality": 12.941176470588236,
+      "verified": 17
+    },
+    "AUDUSD=X_1m_55": {
+      "experiments": 14,
+      "pending_verifications": 14,
+      "total_quality": 640,
+      "avg_quality": 53.333333333333336,
+      "verified": 12
+    },
+    "USDJPY=X_1m_50": {
+      "experiments": 21,
+      "pending_verifications": 21,
+      "total_quality": 350,
+      "avg_quality": 20.58823529411765,
+      "verified": 17
+    },
+    "EURUSD=X_1m_46": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 950,
+      "avg_quality": 63.333333333333336,
+      "verified": 15
+    },
+    "USDCAD=X_1m_35": {
+      "experiments": 16,
+      "pending_verifications": 16,
+      "total_quality": 1200,
+      "avg_quality": 80.0,
+      "verified": 15
+    },
+    "EURUSD=X_1m_34": {
+      "experiments": 29,
+      "pending_verifications": 29,
+      "total_quality": 2060,
+      "avg_quality": 82.4,
+      "verified": 25
+    },
+    "EURUSD=X_1m_47": {
+      "experiments": 26,
+      "pending_verifications": 26,
+      "total_quality": 1690,
+      "avg_quality": 65.0,
+      "verified": 26
+    },
+    "USDJPY=X_1m_59": {
+      "experiments": 10,
+      "pending_verifications": 10,
+      "total_quality": 80,
+      "avg_quality": 8.88888888888889,
+      "verified": 9
+    },
+    "GBPUSD=X_1m_49": {
+      "experiments": 25,
+      "pending_verifications": 25,
+      "total_quality": 1910,
+      "avg_quality": 83.04347826086956,
+      "verified": 23
+    },
+    "USDJPY=X_1m_57": {
+      "experiments": 18,
+      "pending_verifications": 18,
+      "total_quality": 70,
+      "avg_quality": 4.375,
+      "verified": 16
+    },
+    "AUDUSD=X_1m_57": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 710,
+      "avg_quality": 71.0,
+      "verified": 10
+    },
+    "AUDUSD=X_1m_32": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 560,
+      "avg_quality": 70.0,
+      "verified": 8
+    },
+    "AUDUSD=X_1m_33": {
+      "experiments": 23,
+      "pending_verifications": 23,
+      "total_quality": 1330,
+      "avg_quality": 70.0,
+      "verified": 19
+    },
+    "AUDUSD=X_1m_41": {
+      "experiments": 16,
+      "pending_verifications": 16,
+      "total_quality": 760,
+      "avg_quality": 63.333333333333336,
+      "verified": 12
+    },
+    "EURUSD=X_1m_57": {
+      "experiments": 21,
+      "pending_verifications": 21,
+      "total_quality": 1200,
+      "avg_quality": 63.1578947368421,
+      "verified": 19
+    },
+    "USDJPY=X_1m_52": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 90,
+      "avg_quality": 9.0,
+      "verified": 10
+    },
+    "AUDUSD=X_1m_35": {
+      "experiments": 19,
+      "pending_verifications": 19,
+      "total_quality": 1260,
+      "avg_quality": 70.0,
+      "verified": 18
+    },
+    "GBPUSD=X_1m_31": {
+      "experiments": 30,
+      "pending_verifications": 30,
+      "total_quality": 1980,
+      "avg_quality": 76.15384615384616,
+      "verified": 26
+    },
+    "USDCAD=X_1m_57": {
+      "experiments": 14,
+      "pending_verifications": 14,
+      "total_quality": 1050,
+      "avg_quality": 80.76923076923077,
+      "verified": 13
+    },
+    "GBPUSD=X_1m_41": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 940,
+      "avg_quality": 58.75,
+      "verified": 16
+    },
+    "EURUSD=X_1m_37": {
+      "experiments": 22,
+      "pending_verifications": 22,
+      "total_quality": 1470,
+      "avg_quality": 73.5,
+      "verified": 20
+    },
+    "USDCAD=X_1m_32": {
+      "experiments": 22,
+      "pending_verifications": 22,
+      "total_quality": 1550,
+      "avg_quality": 77.5,
+      "verified": 20
+    },
+    "AUDUSD=X_1m_36": {
+      "experiments": 18,
+      "pending_verifications": 18,
+      "total_quality": 1180,
+      "avg_quality": 69.41176470588235,
+      "verified": 17
+    },
+    "USDCAD=X_1m_33": {
+      "experiments": 61,
+      "pending_verifications": 61,
+      "total_quality": 4700,
+      "avg_quality": 79.66101694915254,
+      "verified": 59
+    },
+    "USDCAD=X_1m_39": {
+      "experiments": 34,
+      "pending_verifications": 34,
+      "total_quality": 2700,
+      "avg_quality": 81.81818181818181,
+      "verified": 33
+    },
+    "USDCAD=X_1m_46": {
+      "experiments": 62,
+      "pending_verifications": 62,
+      "total_quality": 5150,
+      "avg_quality": 84.42622950819673,
+      "verified": 61
+    },
+    "GBPUSD=X_1m_48": {
+      "experiments": 68,
+      "pending_verifications": 68,
+      "total_quality": 5230,
+      "avg_quality": 78.05970149253731,
+      "verified": 67
+    },
+    "USDJPY=X_1m_41": {
+      "experiments": 14,
+      "pending_verifications": 14,
+      "total_quality": 170,
+      "avg_quality": 13.076923076923077,
+      "verified": 13
+    },
+    "USDCAD=X_1m_48": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 1100,
+      "avg_quality": 84.61538461538461,
+      "verified": 13
+    },
+    "AUDUSD=X_1m_47": {
+      "experiments": 22,
+      "pending_verifications": 22,
+      "total_quality": 1380,
+      "avg_quality": 72.63157894736842,
+      "verified": 19
+    },
+    "EURUSD=X_1m_35": {
+      "experiments": 123,
+      "pending_verifications": 123,
+      "total_quality": 9860,
+      "avg_quality": 81.48760330578513,
+      "verified": 121
+    },
+    "USDJPY=X_1m_53": {
+      "experiments": 10,
+      "pending_verifications": 10,
+      "total_quality": 60,
+      "avg_quality": 6.666666666666667,
+      "verified": 9
+    },
+    "USDCAD=X_1m_40": {
+      "experiments": 22,
+      "pending_verifications": 22,
+      "total_quality": 1550,
+      "avg_quality": 81.57894736842105,
+      "verified": 19
+    },
+    "AUDUSD=X_1m_50": {
+      "experiments": 18,
+      "pending_verifications": 18,
+      "total_quality": 840,
+      "avg_quality": 56.0,
+      "verified": 15
+    },
+    "GBPUSD=X_1m_37": {
+      "experiments": 16,
+      "pending_verifications": 16,
+      "total_quality": 1200,
+      "avg_quality": 80.0,
+      "verified": 15
+    },
+    "USDCAD=X_1m_58": {
+      "experiments": 68,
+      "pending_verifications": 68,
+      "total_quality": 2450,
+      "avg_quality": 90.74074074074075,
+      "verified": 27
+    },
+    "EURUSD=X_1m_42": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 610,
+      "avg_quality": 67.77777777777777,
+      "verified": 9
+    },
+    "EURUSD=X_1m_31": {
+      "experiments": 33,
+      "pending_verifications": 33,
+      "total_quality": 2470,
+      "avg_quality": 79.6774193548387,
+      "verified": 31
+    },
+    "USDJPY=X_1m_56": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 80,
+      "avg_quality": 6.666666666666667,
+      "verified": 12
+    },
+    "USDJPY=X_1m_42": {
+      "experiments": 19,
+      "pending_verifications": 19,
+      "total_quality": 150,
+      "avg_quality": 9.375,
+      "verified": 16
+    },
+    "AUDUSD=X_1m_37": {
+      "experiments": 19,
+      "pending_verifications": 19,
+      "total_quality": 1080,
+      "avg_quality": 67.5,
+      "verified": 16
+    },
+    "GBPUSD=X_1m_59": {
+      "experiments": 19,
+      "pending_verifications": 19,
+      "total_quality": 1540,
+      "avg_quality": 81.05263157894737,
+      "verified": 19
+    },
+    "EURUSD=X_1m_45": {
+      "experiments": 29,
+      "pending_verifications": 29,
+      "total_quality": 850,
+      "avg_quality": 85.0,
+      "verified": 10
+    },
+    "USDJPY=X_1m_45": {
+      "experiments": 13,
+      "pending_verifications": 13,
+      "total_quality": 140,
+      "avg_quality": 14.0,
+      "verified": 10
+    },
+    "GBPUSD=X_1m_56": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 1420,
+      "avg_quality": 83.52941176470588,
+      "verified": 17
+    },
+    "USDCAD=X_1m_52": {
+      "experiments": 77,
+      "pending_verifications": 77,
+      "total_quality": 6250,
+      "avg_quality": 83.33333333333333,
+      "verified": 75
+    },
+    "USDJPY=X_1m_31": {
+      "experiments": 13,
+      "pending_verifications": 13,
+      "total_quality": 300,
+      "avg_quality": 25.0,
+      "verified": 12
+    },
+    "USDJPY=X_1m_55": {
+      "experiments": 12,
+      "pending_verifications": 12,
+      "total_quality": 140,
+      "avg_quality": 14.0,
+      "verified": 10
+    },
+    "AUDUSD=X_1m_56": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 970,
+      "avg_quality": 69.28571428571429,
+      "verified": 14
+    },
+    "EURUSD=X_1m_43": {
+      "experiments": 146,
+      "pending_verifications": 146,
+      "total_quality": 11520,
+      "avg_quality": 80.0,
+      "verified": 144
+    },
+    "USDCAD=X_1m_59": {
+      "experiments": 119,
+      "pending_verifications": 119,
+      "total_quality": 9850,
+      "avg_quality": 83.47457627118644,
+      "verified": 118
+    },
+    "AUDUSD=X_1m_43": {
+      "experiments": 21,
+      "pending_verifications": 21,
+      "total_quality": 940,
+      "avg_quality": 52.22222222222222,
+      "verified": 18
+    },
+    "EURUSD=X_1m_32": {
+      "experiments": 12,
+      "pending_verifications": 12,
+      "total_quality": 660,
+      "avg_quality": 66.0,
+      "verified": 10
+    },
+    "AUDUSD=X_1m_49": {
+      "experiments": 19,
+      "pending_verifications": 19,
+      "total_quality": 1150,
+      "avg_quality": 71.875,
+      "verified": 16
+    },
+    "USDJPY=X_1m_32": {
+      "experiments": 18,
+      "pending_verifications": 18,
+      "total_quality": 150,
+      "avg_quality": 10.0,
+      "verified": 15
+    },
+    "GBPUSD=X_1m_39": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 1310,
+      "avg_quality": 77.05882352941177,
+      "verified": 17
+    },
+    "USDJPY=X_1m_51": {
+      "experiments": 23,
+      "pending_verifications": 23,
+      "total_quality": 360,
+      "avg_quality": 17.142857142857142,
+      "verified": 21
+    },
+    "USDCAD=X_1m_44": {
+      "experiments": 21,
+      "pending_verifications": 21,
+      "total_quality": 1550,
+      "avg_quality": 77.5,
+      "verified": 20
+    },
+    "EURUSD=X_1m_50": {
+      "experiments": 19,
+      "pending_verifications": 19,
+      "total_quality": 1060,
+      "avg_quality": 70.66666666666667,
+      "verified": 15
+    },
+    "USDCAD=X_1m_34": {
+      "experiments": 19,
+      "pending_verifications": 19,
+      "total_quality": 1150,
+      "avg_quality": 71.875,
+      "verified": 16
+    },
+    "GBPUSD=X_1m_38": {
+      "experiments": 17,
+      "pending_verifications": 17,
+      "total_quality": 1090,
+      "avg_quality": 68.125,
+      "verified": 16
+    },
+    "USDCAD=X_1m_37": {
+      "experiments": 20,
+      "pending_verifications": 20,
+      "total_quality": 1500,
+      "avg_quality": 83.33333333333333,
+      "verified": 18
+    },
+    "USDJPY=X_1m_35": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 310,
+      "avg_quality": 23.846153846153847,
+      "verified": 13
+    },
+    "USDJPY=X_1m_49": {
+      "experiments": 18,
+      "pending_verifications": 18,
+      "total_quality": 160,
+      "avg_quality": 10.666666666666666,
+      "verified": 15
+    },
+    "AUDUSD=X_1m_52": {
+      "experiments": 21,
+      "pending_verifications": 21,
+      "total_quality": 1500,
+      "avg_quality": 75.0,
+      "verified": 20
+    },
+    "USDCAD=X_1m_53": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 800,
+      "avg_quality": 80.0,
+      "verified": 10
+    },
+    "USDCAD=X_1m_56": {
+      "experiments": 73,
+      "pending_verifications": 73,
+      "total_quality": 6200,
+      "avg_quality": 84.93150684931507,
+      "verified": 73
+    },
+    "USDCAD=X_1m_41": {
+      "experiments": 44,
+      "pending_verifications": 44,
+      "total_quality": 1700,
+      "avg_quality": 85.0,
+      "verified": 20
+    },
+    "AUDUSD=X_1m_44": {
+      "experiments": 10,
+      "pending_verifications": 10,
+      "total_quality": 580,
+      "avg_quality": 64.44444444444444,
+      "verified": 9
+    },
+    "EURUSD=X_1m_40": {
+      "experiments": 73,
+      "pending_verifications": 73,
+      "total_quality": 5280,
+      "avg_quality": 74.36619718309859,
+      "verified": 71
+    },
+    "GBPUSD=X_1m_43": {
+      "experiments": 13,
+      "pending_verifications": 13,
+      "total_quality": 950,
+      "avg_quality": 79.16666666666667,
+      "verified": 12
+    },
+    "GBPUSD=X_1m_57": {
+      "experiments": 53,
+      "pending_verifications": 53,
+      "total_quality": 3550,
+      "avg_quality": 69.6078431372549,
+      "verified": 51
+    },
+    "EURUSD=X_1m_38": {
+      "experiments": 14,
+      "pending_verifications": 14,
+      "total_quality": 980,
+      "avg_quality": 81.66666666666667,
+      "verified": 12
+    },
+    "USDCAD=X_1m_45": {
+      "experiments": 25,
+      "pending_verifications": 25,
+      "total_quality": 1900,
+      "avg_quality": 79.16666666666667,
+      "verified": 24
+    },
+    "EURUSD=X_1m_44": {
+      "experiments": 11,
+      "pending_verifications": 11,
+      "total_quality": 730,
+      "avg_quality": 81.11111111111111,
+      "verified": 9
+    },
+    "USDJPY=X_1m_38": {
+      "experiments": 9,
+      "pending_verifications": 9,
+      "total_quality": 200,
+      "avg_quality": 22.22222222222222,
+      "verified": 9
+    },
+    "GBPUSD=X_1m_46": {
+      "experiments": 23,
+      "pending_verifications": 23,
+      "total_quality": 1280,
+      "avg_quality": 71.11111111111111,
+      "verified": 18
+    },
+    "EURUSD=X_1m_49": {
+      "experiments": 66,
+      "pending_verifications": 66,
+      "total_quality": 4160,
+      "avg_quality": 65.0,
+      "verified": 64
+    },
+    "AUDUSD=X_1m_45": {
+      "experiments": 12,
+      "pending_verifications": 12,
+      "total_quality": 660,
+      "avg_quality": 60.0,
+      "verified": 11
+    },
+    "GBPUSD=X_1m_33": {
+      "experiments": 16,
+      "pending_verifications": 16,
+      "total_quality": 860,
+      "avg_quality": 71.66666666666667,
+      "verified": 12
+    },
+    "EURUSD=X_1m_58": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 880,
+      "avg_quality": 73.33333333333333,
+      "verified": 12
+    },
+    "GBPUSD=X_1m_50": {
+      "experiments": 53,
+      "pending_verifications": 53,
+      "total_quality": 3810,
+      "avg_quality": 76.2,
+      "verified": 50
+    },
+    "AUDUSD=X_1m_42": {
+      "experiments": 13,
+      "pending_verifications": 13,
+      "total_quality": 880,
+      "avg_quality": 73.33333333333333,
+      "verified": 12
+    },
+    "USDCAD=X_1m_42": {
+      "experiments": 18,
+      "pending_verifications": 18,
+      "total_quality": 1300,
+      "avg_quality": 81.25,
+      "verified": 16
+    },
+    "AUDUSD=X_1m_46": {
+      "experiments": 14,
+      "pending_verifications": 14,
+      "total_quality": 930,
+      "avg_quality": 77.5,
+      "verified": 12
+    },
+    "EURUSD=X_1m_48": {
+      "experiments": 16,
+      "pending_verifications": 16,
+      "total_quality": 880,
+      "avg_quality": 73.33333333333333,
+      "verified": 12
+    },
+    "USDCAD=X_1m_38": {
+      "experiments": 12,
+      "pending_verifications": 12,
+      "total_quality": 850,
+      "avg_quality": 77.27272727272727,
+      "verified": 11
+    },
+    "AUDUSD=X_1m_31": {
+      "experiments": 15,
+      "pending_verifications": 15,
+      "total_quality": 780,
+      "avg_quality": 60.0,
+      "verified": 13
+    },
+    "EURUSD=X_1m_56": {
+      "experiments": 16,
+      "pending_verifications": 16,
+      "total_quality": 950,
+      "avg_quality": 67.85714285714286,
+      "verified": 14
+    }
+  },
+  "total_experiments": 6346,
+  "successful": 2965,
+  "failed": 0,
+  "last_update": "2025-10-08T12:31:19.438540"
+}

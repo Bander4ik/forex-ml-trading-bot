@@ -1,0 +1,9 @@
+{
+  "symbol": "AUDUSD=X",
+  "interval": "1h",
+  "total_predictions": 128,
+  "correct_predictions": 0,
+  "iterations": 1,
+  "experience": [],
+  "last_update": "2025-10-07T16:30:17.690853"
+}

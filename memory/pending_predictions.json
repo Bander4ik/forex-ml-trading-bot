@@ -1,0 +1,4654 @@
+[
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 43,
+    "prediction": {
+      "predicted_price": 150.34595591675284,
+      "current_price": 152.59500122070312,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:51:04.168707"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 54,
+    "prediction": {
+      "predicted_price": 150.34508828638468,
+      "current_price": 152.59800720214844,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:51:18.660580"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 1.166569912106035,
+      "current_price": 1.162520408630371,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:51:30.443578"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 52,
+    "prediction": {
+      "predicted_price": 150.34418951755097,
+      "current_price": 152.61000061035156,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:51:36.509281"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950449199670603,
+      "current_price": 1.3953700065612793,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:51:45.001246"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 53,
+    "prediction": {
+      "predicted_price": 0.658289055010038,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:51:55.459272"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.395332695148462,
+      "current_price": 1.395300030708313,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:52:01.409604"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 150.3467509343586,
+      "current_price": 152.593994140625,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:52:06.987815"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3408176909074903,
+      "current_price": 1.3413995504379272,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:52:12.740543"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 48,
+    "prediction": {
+      "predicted_price": 150.3438275627257,
+      "current_price": 152.59500122070312,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:52:18.202362"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 59,
+    "prediction": {
+      "predicted_price": 0.658289055010038,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:52:22.033485"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 0.658289055010038,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:52:25.790091"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 52,
+    "prediction": {
+      "predicted_price": 1.3953036382866564,
+      "current_price": 1.3952800035476685,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:52:48.632963"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 52,
+    "prediction": {
+      "predicted_price": 1.3407958052718925,
+      "current_price": 1.3414175510406494,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:52:54.187022"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 150.34322548941958,
+      "current_price": 152.59100341796875,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:52:59.609925"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 46,
+    "prediction": {
+      "predicted_price": 150.3443417614225,
+      "current_price": 152.59100341796875,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:53:13.965574"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3407958052718925,
+      "current_price": 1.3414175510406494,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:53:19.484015"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 44,
+    "prediction": {
+      "predicted_price": 1.3953088138040897,
+      "current_price": 1.3952800035476685,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:53:30.931365"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3953088138040897,
+      "current_price": 1.3952800035476685,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:53:36.615398"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 0.6582776925199884,
+      "current_price": 0.656555712223053,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:53:46.790433"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3952656735405864,
+      "current_price": 1.3952699899673462,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:53:52.237086"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 1.3407774654089508,
+      "current_price": 1.3414175510406494,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:54:00.651946"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950244647063437,
+      "current_price": 1.3952699899673462,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:54:03.009541"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950244647063437,
+      "current_price": 1.3952699899673462,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:54:05.137727"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3952986661415934,
+      "current_price": 1.3952800035476685,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:54:13.495706"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 44,
+    "prediction": {
+      "predicted_price": 0.6582776925199884,
+      "current_price": 0.656555712223053,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:54:17.473297"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3407722588453077,
+      "current_price": 1.3414175510406494,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:54:23.381088"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 1.3407722588453077,
+      "current_price": 1.3414175510406494,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:54:29.218092"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 46,
+    "prediction": {
+      "predicted_price": 0.6582776925199884,
+      "current_price": 0.656555712223053,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:54:33.304957"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 54,
+    "prediction": {
+      "predicted_price": 1.39527344792614,
+      "current_price": 1.3952699899673462,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:54:39.219011"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3407722588453077,
+      "current_price": 1.3414175510406494,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:54:45.083342"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950253192030897,
+      "current_price": 1.3951799869537354,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:54:47.183142"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 1.3407722588453077,
+      "current_price": 1.3414175510406494,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:55:02.671036"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 0.6582776925199884,
+      "current_price": 0.656555712223053,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:55:06.533076"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.1665782313713473,
+      "current_price": 1.162520408630371,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:55:16.561511"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 150.34452470803637,
+      "current_price": 152.63900756835938,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:55:22.511136"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 47,
+    "prediction": {
+      "predicted_price": 0.658287206325148,
+      "current_price": 0.6565126180648804,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:55:26.166941"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 48,
+    "prediction": {
+      "predicted_price": 1.166578525381192,
+      "current_price": 1.162520408630371,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:55:31.747707"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 52,
+    "prediction": {
+      "predicted_price": 1.340740170657829,
+      "current_price": 1.341309666633606,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:55:41.961281"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3949188895459812,
+      "current_price": 1.3949999809265137,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:55:47.021563"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 1.340740170657829,
+      "current_price": 1.341309666633606,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:55:52.129841"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.340740170657829,
+      "current_price": 1.341309666633606,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:56:08.160718"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.340740170657829,
+      "current_price": 1.341309666633606,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:56:18.581403"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 44,
+    "prediction": {
+      "predicted_price": 150.35618703218483,
+      "current_price": 152.71200561523438,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:56:23.867252"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.395346395438682,
+      "current_price": 1.395359992980957,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:56:29.090689"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.395346395438682,
+      "current_price": 1.395359992980957,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:56:34.359987"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 1.340725578580778,
+      "current_price": 1.3412736654281616,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:56:39.489122"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.1665674463091857,
+      "current_price": 1.1623852252960205,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:56:44.725578"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 0.658287206325148,
+      "current_price": 0.6565126180648804,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:56:48.551771"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.1665674463091857,
+      "current_price": 1.1623852252960205,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:56:53.582836"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.340725578580778,
+      "current_price": 1.3412736654281616,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:56:58.906525"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3953523103992294,
+      "current_price": 1.3953900337219238,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:57:04.036978"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 37,
+    "prediction": {
+      "predicted_price": 0.658287206325148,
+      "current_price": 0.6565126180648804,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:57:07.649788"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3953523103992294,
+      "current_price": 1.3953900337219238,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:57:13.804973"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 36,
+    "prediction": {
+      "predicted_price": 0.658287206325148,
+      "current_price": 0.6565126180648804,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:57:17.470880"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 54,
+    "prediction": {
+      "predicted_price": 1.395456133597044,
+      "current_price": 1.3954999446868896,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:57:22.561548"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 44,
+    "prediction": {
+      "predicted_price": 150.35940336790534,
+      "current_price": 152.73399353027344,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:57:27.959897"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 1.395456133597044,
+      "current_price": 1.3954999446868896,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:57:32.978774"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950642245058271,
+      "current_price": 1.3954299688339233,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:57:35.248333"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3407922466456421,
+      "current_price": 1.340644359588623,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:57:43.447860"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 36,
+    "prediction": {
+      "predicted_price": 1.1664584990768208,
+      "current_price": 1.1615750789642334,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:57:48.712503"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3407922466456421,
+      "current_price": 1.340644359588623,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:57:56.504683"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 48,
+    "prediction": {
+      "predicted_price": 1.3953702273555575,
+      "current_price": 1.3954099416732788,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:58:01.874814"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 47,
+    "prediction": {
+      "predicted_price": 1.3407922466456421,
+      "current_price": 1.340644359588623,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:58:07.061241"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 59,
+    "prediction": {
+      "predicted_price": 0.6583073714129509,
+      "current_price": 0.6561249494552612,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:58:10.595590"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 37,
+    "prediction": {
+      "predicted_price": 150.3599031660897,
+      "current_price": 152.76699829101562,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:58:15.872935"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3953638765876044,
+      "current_price": 1.3953700065612793,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:58:21.024015"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 39,
+    "prediction": {
+      "predicted_price": 150.3599031660897,
+      "current_price": 152.76699829101562,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:58:26.072785"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 35,
+    "prediction": {
+      "predicted_price": 1.1664736812625613,
+      "current_price": 1.1617100238800049,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:58:31.507214"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3953638765876044,
+      "current_price": 1.3953700065612793,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:58:36.762599"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 44,
+    "prediction": {
+      "predicted_price": 1.1664736812625613,
+      "current_price": 1.1617100238800049,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:58:41.996902"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 43,
+    "prediction": {
+      "predicted_price": 1.1664736812625613,
+      "current_price": 1.1617100238800049,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:58:47.284232"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 54,
+    "prediction": {
+      "predicted_price": 1.1664736812625613,
+      "current_price": 1.1617100238800049,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:58:52.615047"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 0.6583073714129509,
+      "current_price": 0.6561249494552612,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:58:56.351557"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 1.3407980778418365,
+      "current_price": 1.3408780097961426,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:59:01.623818"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950932384714019,
+      "current_price": 1.3953800201416016,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:59:03.825394"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 35,
+    "prediction": {
+      "predicted_price": 150.35793687793182,
+      "current_price": 152.73399353027344,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:59:09.263699"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3407980778418365,
+      "current_price": 1.3408780097961426,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:59:17.195385"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3407980778418365,
+      "current_price": 1.3408780097961426,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:59:22.554038"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 55,
+    "prediction": {
+      "predicted_price": 0.6583090974313959,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:59:26.207492"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3949708564111578,
+      "current_price": 1.3950999975204468,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:59:31.590032"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 48,
+    "prediction": {
+      "predicted_price": 150.35909468005946,
+      "current_price": 152.74000549316406,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T11:59:37.496677"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 32,
+    "prediction": {
+      "predicted_price": 1.3949708564111578,
+      "current_price": 1.3950999975204468,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T11:59:42.921045"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 0.6583090974313959,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T11:59:52.004285"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 1.1664808633951915,
+      "current_price": 1.1617100238800049,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:00:00.259892"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3953194923426155,
+      "current_price": 1.3954099416732788,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:00:05.536655"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 37,
+    "prediction": {
+      "predicted_price": 1.3953194923426155,
+      "current_price": 1.3954099416732788,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:00:10.896058"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 0.6583090974313959,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:00:14.619492"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 0.6583090974313959,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:00:18.360488"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.395102758550455,
+      "current_price": 1.3952800035476685,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:00:23.265051"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 150.3581429242633,
+      "current_price": 152.74600219726562,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:00:28.412563"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.395102758550455,
+      "current_price": 1.3952800035476685,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:00:33.327757"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950950322572206,
+      "current_price": 1.3952699899673462,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:00:35.431433"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 0.6583090974313959,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:00:39.110926"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.395312084689745,
+      "current_price": 1.3952699899673462,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:00:44.604119"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3408218527339284,
+      "current_price": 1.3408061265945435,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:00:50.018173"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 0.6583090974313959,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:00:53.662564"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 1.1665180488519726,
+      "current_price": 1.1618449687957764,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:01:01.716967"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 37,
+    "prediction": {
+      "predicted_price": 1.3952533918960197,
+      "current_price": 1.395259976387024,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:01:06.939886"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 57,
+    "prediction": {
+      "predicted_price": 1.1665180488519726,
+      "current_price": 1.1618449687957764,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:01:12.540309"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 1.1665180488519726,
+      "current_price": 1.1618449687957764,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:01:17.651629"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 1.3408200307093445,
+      "current_price": 1.3408420085906982,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:01:22.479640"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3408200307093445,
+      "current_price": 1.3408420085906982,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:01:30.204190"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 56,
+    "prediction": {
+      "predicted_price": 150.3575400177183,
+      "current_price": 152.7550048828125,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:01:37.935747"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 32,
+    "prediction": {
+      "predicted_price": 150.3575400177183,
+      "current_price": 152.7550048828125,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:01:43.035141"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.394913784534484,
+      "current_price": 1.3949999809265137,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:01:50.165116"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 31,
+    "prediction": {
+      "predicted_price": 1.3408200307093445,
+      "current_price": 1.3408420085906982,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:01:55.515186"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3952162899435823,
+      "current_price": 1.3952399492263794,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:02:03.250232"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 46,
+    "prediction": {
+      "predicted_price": 1.3408200307093445,
+      "current_price": 1.3408420085906982,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:02:08.383072"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 48,
+    "prediction": {
+      "predicted_price": 1.1665286727084057,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:02:13.432807"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 35,
+    "prediction": {
+      "predicted_price": 0.6582726783154352,
+      "current_price": 0.6563402414321899,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:02:19.386921"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 150.3580688115074,
+      "current_price": 152.75900268554688,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:02:24.656418"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3408198862016676,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:02:30.016394"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 34,
+    "prediction": {
+      "predicted_price": 1.1665211247650402,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:02:35.451250"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3408198862016676,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:02:42.764701"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3408198862016676,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:02:47.757483"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.1665211247650402,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:02:53.004181"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1665211247650402,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:02:57.878235"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 37,
+    "prediction": {
+      "predicted_price": 1.1665211247650402,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:03:02.917718"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950800341986238,
+      "current_price": 1.3954600095748901,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:03:07.167173"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3408198862016676,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:03:14.225140"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 43,
+    "prediction": {
+      "predicted_price": 1.1665211247650402,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:03:19.431557"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 35,
+    "prediction": {
+      "predicted_price": 1.3408421911486084,
+      "current_price": 1.340752124786377,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:03:24.670931"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.395401033131636,
+      "current_price": 1.3954499959945679,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:03:29.734234"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 34,
+    "prediction": {
+      "predicted_price": 1.395401033131636,
+      "current_price": 1.3954499959945679,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:03:35.383850"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 36,
+    "prediction": {
+      "predicted_price": 1.3954852533889157,
+      "current_price": 1.395509958267212,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:03:40.791533"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1664950691752491,
+      "current_price": 1.1615750789642334,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:03:46.027169"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 57,
+    "prediction": {
+      "predicted_price": 1.3408421911486084,
+      "current_price": 1.340752124786377,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:03:51.799570"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3408421911486084,
+      "current_price": 1.340752124786377,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:03:59.346007"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3953605188297886,
+      "current_price": 1.395300030708313,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:04:08.343359"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 43,
+    "prediction": {
+      "predicted_price": 1.3408421911486084,
+      "current_price": 1.340752124786377,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:04:15.813195"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 150.3572922197069,
+      "current_price": 152.86099243164062,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:04:24.059361"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 38,
+    "prediction": {
+      "predicted_price": 1.3954131623131574,
+      "current_price": 1.3954700231552124,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:04:30.307730"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3954131623131574,
+      "current_price": 1.3954700231552124,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:04:37.548268"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3949444495299206,
+      "current_price": 1.3950999975204468,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:04:43.633017"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3408432334649658,
+      "current_price": 1.3406083583831787,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:04:49.337080"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 46,
+    "prediction": {
+      "predicted_price": 1.3408432334649658,
+      "current_price": 1.3406083583831787,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:04:54.744514"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 150.3572028284526,
+      "current_price": 152.83200073242188,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:05:00.953841"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 54,
+    "prediction": {
+      "predicted_price": 1.3408432334649658,
+      "current_price": 1.3406083583831787,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:05:07.895207"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.1665079908065854,
+      "current_price": 1.161440134048462,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:05:14.060938"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.395092321511417,
+      "current_price": 1.3953499794006348,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:05:16.463459"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 150.35731951368416,
+      "current_price": 152.8350067138672,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:05:23.023758"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 59,
+    "prediction": {
+      "predicted_price": 0.6582678217605874,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:05:29.427316"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 56,
+    "prediction": {
+      "predicted_price": 150.35731951368416,
+      "current_price": 152.8260040283203,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:05:35.921517"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 1.3408762239830363,
+      "current_price": 1.3407701253890991,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:05:43.620218"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3408762239830363,
+      "current_price": 1.3407701253890991,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:05:49.941305"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 32,
+    "prediction": {
+      "predicted_price": 150.3572028284526,
+      "current_price": 152.81300354003906,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:05:56.450841"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3408762239830363,
+      "current_price": 1.3407701253890991,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:06:03.468641"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 32,
+    "prediction": {
+      "predicted_price": 1.3950997839898571,
+      "current_price": 1.395169973373413,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:06:13.358184"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 54,
+    "prediction": {
+      "predicted_price": 0.6582678217605874,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:06:18.356466"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 32,
+    "prediction": {
+      "predicted_price": 1.3408924603275367,
+      "current_price": 1.3410218954086304,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:06:27.288617"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 1.1663603182272264,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:06:33.127782"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 150.35771144594457,
+      "current_price": 152.76499938964844,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:06:38.967762"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 0.6582678217605874,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:06:43.067459"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 30,
+    "prediction": {
+      "predicted_price": 1.3950997839898571,
+      "current_price": 1.395169973373413,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:06:49.453828"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 44,
+    "prediction": {
+      "predicted_price": 1.3408924603275367,
+      "current_price": 1.3410218954086304,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:06:55.459129"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 0.6582678217605874,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:06:59.718191"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 30,
+    "prediction": {
+      "predicted_price": 1.3950628013675814,
+      "current_price": 1.395110011100769,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:07:05.726363"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 0.6582678217605874,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:07:09.593089"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 0.6582678217605874,
+      "current_price": 0.6562541127204895,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:07:13.698895"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 150.3548508982087,
+      "current_price": 152.75,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:07:19.236713"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3409177272263029,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:07:25.022220"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 1.3409177272263029,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:07:30.550736"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 55,
+    "prediction": {
+      "predicted_price": 150.35893206782148,
+      "current_price": 152.75900268554688,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:07:36.338921"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 32,
+    "prediction": {
+      "predicted_price": 0.6582894271022357,
+      "current_price": 0.6563833355903625,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:07:40.081787"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 52,
+    "prediction": {
+      "predicted_price": 1.3409177272263029,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:07:46.670219"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.1662628004260007,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:07:52.697321"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 55,
+    "prediction": {
+      "predicted_price": 1.3409177272263029,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:07:58.534280"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 36,
+    "prediction": {
+      "predicted_price": 1.1662628004260007,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:08:04.104979"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 43,
+    "prediction": {
+      "predicted_price": 1.3948911145685046,
+      "current_price": 1.3948999643325806,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:08:10.228622"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 1.1662628004260007,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:08:15.955412"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.1662628004260007,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:08:21.323239"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950248329627615,
+      "current_price": 1.3952800035476685,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:08:23.617822"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 0.6582894271022357,
+      "current_price": 0.6563833355903625,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:08:27.485853"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 47,
+    "prediction": {
+      "predicted_price": 1.3953720199510307,
+      "current_price": 1.3953100442886353,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:08:33.153092"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950834070595488,
+      "current_price": 1.3953100442886353,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:08:38.164286"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 35,
+    "prediction": {
+      "predicted_price": 1.1662614833591949,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:08:43.763377"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 31,
+    "prediction": {
+      "predicted_price": 1.1662614833591949,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:08:49.127292"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 37,
+    "prediction": {
+      "predicted_price": 0.6582894271022357,
+      "current_price": 0.6563833355903625,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:08:53.033408"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 48,
+    "prediction": {
+      "predicted_price": 1.3409297729153484,
+      "current_price": 1.340985894203186,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:08:59.446808"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 31,
+    "prediction": {
+      "predicted_price": 0.6582894271022357,
+      "current_price": 0.6563833355903625,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:09:03.678506"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 43,
+    "prediction": {
+      "predicted_price": 0.6582894271022357,
+      "current_price": 0.6563833355903625,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:09:07.765474"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 55,
+    "prediction": {
+      "predicted_price": 1.3409297729153484,
+      "current_price": 1.340985894203186,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:09:13.266985"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 43,
+    "prediction": {
+      "predicted_price": 0.6582894271022357,
+      "current_price": 0.6563833355903625,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:09:17.906797"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 1.1662590683445568,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:09:23.766480"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 55,
+    "prediction": {
+      "predicted_price": 1.3952242295270927,
+      "current_price": 1.395259976387024,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:09:29.884801"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3949958258876731,
+      "current_price": 1.3952499628067017,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:09:32.138760"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3409230056573005,
+      "current_price": 1.3409318923950195,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:09:37.692976"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1662590683445568,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:09:43.890039"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 34,
+    "prediction": {
+      "predicted_price": 1.1662590683445568,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:09:49.357074"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 48,
+    "prediction": {
+      "predicted_price": 1.3951494023779125,
+      "current_price": 1.3951900005340576,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:09:55.020992"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 150.34998003520658,
+      "current_price": 152.7469940185547,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:10:00.537295"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1662590683445568,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:10:06.265280"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 47,
+    "prediction": {
+      "predicted_price": 0.6583001747404,
+      "current_price": 0.6562971472740173,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:10:10.684652"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 46,
+    "prediction": {
+      "predicted_price": 1.3409230056573005,
+      "current_price": 1.3409318923950195,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:10:18.356576"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 150.3503432206653,
+      "current_price": 152.7449951171875,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:10:25.878752"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 54,
+    "prediction": {
+      "predicted_price": 1.166250527675899,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:10:32.446579"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 31,
+    "prediction": {
+      "predicted_price": 0.6583001747404,
+      "current_price": 0.6562971472740173,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:10:36.590314"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 36,
+    "prediction": {
+      "predicted_price": 1.340900320614378,
+      "current_price": 1.3408780097961426,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:10:42.158701"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 0.6583001747404,
+      "current_price": 0.6562971472740173,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:10:46.141658"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 55,
+    "prediction": {
+      "predicted_price": 150.33882240295404,
+      "current_price": 152.73599243164062,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:10:54.508145"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.340900320614378,
+      "current_price": 1.3408780097961426,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:11:00.036590"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.395088974846143,
+      "current_price": 1.395419955253601,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:11:02.182460"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3953825773208066,
+      "current_price": 1.395359992980957,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:11:07.918185"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3953825773208066,
+      "current_price": 1.395359992980957,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:11:14.361823"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 34,
+    "prediction": {
+      "predicted_price": 0.6583001747404,
+      "current_price": 0.6562971472740173,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:11:18.952496"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.340894349037655,
+      "current_price": 1.3408960103988647,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:11:25.364732"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1662222333254797,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:11:31.643299"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 30,
+    "prediction": {
+      "predicted_price": 0.6582988915052616,
+      "current_price": 0.6563402414321899,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:11:35.673333"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 39,
+    "prediction": {
+      "predicted_price": 1.3953815509834566,
+      "current_price": 1.395400047302246,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:11:41.362545"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 0.6582988915052616,
+      "current_price": 0.6563402414321899,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:11:45.003617"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 1.1662222333254797,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:11:50.688546"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.340894349037655,
+      "current_price": 1.3408960103988647,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:11:56.229156"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 30,
+    "prediction": {
+      "predicted_price": 1.340894349037655,
+      "current_price": 1.3408960103988647,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:12:04.593906"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.395446795921554,
+      "current_price": 1.3954800367355347,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:12:10.393320"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 43,
+    "prediction": {
+      "predicted_price": 0.6582988915052616,
+      "current_price": 0.6563402414321899,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:12:19.149958"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3953939951886656,
+      "current_price": 1.3954499959945679,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:12:26.062258"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 37,
+    "prediction": {
+      "predicted_price": 150.35098639775836,
+      "current_price": 152.76800537109375,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:12:31.770341"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 0.6582988915052616,
+      "current_price": 0.6563402414321899,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:12:35.785883"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.395446795921554,
+      "current_price": 1.3954800367355347,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:12:44.835626"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.395446795921554,
+      "current_price": 1.3954800367355347,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:12:50.745540"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 52,
+    "prediction": {
+      "predicted_price": 0.6582988915052616,
+      "current_price": 0.6563402414321899,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:12:54.651525"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 31,
+    "prediction": {
+      "predicted_price": 1.3953939951886656,
+      "current_price": 1.3954499959945679,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:13:00.154477"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3953939951886656,
+      "current_price": 1.3954499959945679,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:13:05.955195"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 150.35770383005288,
+      "current_price": 152.76699829101562,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:13:11.763952"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3409043870014807,
+      "current_price": 1.3408061265945435,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:13:17.572031"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 57,
+    "prediction": {
+      "predicted_price": 150.35068745301257,
+      "current_price": 152.7550048828125,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:13:23.262454"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 53,
+    "prediction": {
+      "predicted_price": 150.35068745301257,
+      "current_price": 152.7550048828125,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:13:30.406759"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 59,
+    "prediction": {
+      "predicted_price": 0.6583013551702663,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:13:36.338053"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 32,
+    "prediction": {
+      "predicted_price": 0.6583013551702663,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:13:40.713779"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3953450615977478,
+      "current_price": 1.3952800035476685,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:13:46.889254"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 1.1662205567636659,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:13:58.825950"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 0.6583013551702663,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:14:02.503264"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 0.6583013551702663,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:14:06.528947"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 150.3587138932243,
+      "current_price": 152.75599670410156,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:14:11.871194"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 54,
+    "prediction": {
+      "predicted_price": 0.6583013551702663,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:14:16.923269"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1662298477355926,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:14:23.240267"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 36,
+    "prediction": {
+      "predicted_price": 1.1662298477355926,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:14:28.914796"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3410182760535252,
+      "current_price": 1.3410937786102295,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:14:34.621056"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 32,
+    "prediction": {
+      "predicted_price": 0.6583013551702663,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:14:41.415662"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 150.3301701447623,
+      "current_price": 152.73800659179688,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:14:47.553036"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 1.3410182760535252,
+      "current_price": 1.3410937786102295,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:14:53.170445"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 0.6583013551702663,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:14:56.760560"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 55,
+    "prediction": {
+      "predicted_price": 1.3951638815644347,
+      "current_price": 1.3951900005340576,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:15:02.673945"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 37,
+    "prediction": {
+      "predicted_price": 0.6583013551702663,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:15:06.681681"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 59,
+    "prediction": {
+      "predicted_price": 0.6583013551702663,
+      "current_price": 0.656469464302063,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:15:10.204496"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 32,
+    "prediction": {
+      "predicted_price": 1.1662298477355926,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:15:16.552000"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1662298477355926,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:15:21.903087"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3952012041412878,
+      "current_price": 1.3952100276947021,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:15:27.608675"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 150.32014450930035,
+      "current_price": 152.7169952392578,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:15:32.894565"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3413837862162927,
+      "current_price": 1.3411837816238403,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:15:38.524066"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1662234129444473,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:15:43.896751"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 38,
+    "prediction": {
+      "predicted_price": 1.3413837862162927,
+      "current_price": 1.3411837816238403,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:15:52.473284"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1662234129444473,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:15:58.181312"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 46,
+    "prediction": {
+      "predicted_price": 1.3951576775014585,
+      "current_price": 1.3951799869537354,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:16:04.202814"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3951576775014585,
+      "current_price": 1.3951799869537354,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:16:09.500570"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 34,
+    "prediction": {
+      "predicted_price": 1.1662234129444473,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:16:15.250377"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 1.1662234129444473,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:16:23.045832"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3413407654016356,
+      "current_price": 1.3412556648254395,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:16:29.436046"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 0.6582872018038602,
+      "current_price": 0.6565988063812256,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:16:34.343720"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.395070795990849,
+      "current_price": 1.395169973373413,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:16:40.644850"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.395070795990849,
+      "current_price": 1.395169973373413,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:16:46.407902"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 46,
+    "prediction": {
+      "predicted_price": 1.3413407654016356,
+      "current_price": 1.3412556648254395,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:16:51.851309"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 1.3949916225727068,
+      "current_price": 1.3951499462127686,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:16:57.710266"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3949916225727068,
+      "current_price": 1.3951499462127686,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:17:03.750306"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950085894935251,
+      "current_price": 1.3951799869537354,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:17:05.912273"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 43,
+    "prediction": {
+      "predicted_price": 1.3949080750043275,
+      "current_price": 1.3948999643325806,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:17:11.376919"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1662328441968512,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:17:16.548118"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 1.3950042973661383,
+      "current_price": 1.3951499462127686,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:17:22.081502"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3950042973661383,
+      "current_price": 1.3951499462127686,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:17:27.430344"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3950848918662646,
+      "current_price": 1.395169973373413,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:17:32.864260"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3412936145643481,
+      "current_price": 1.3411476612091064,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:17:38.792188"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 0.658275713400977,
+      "current_price": 0.656728208065033,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:17:42.631369"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 1.3412936145643481,
+      "current_price": 1.3411476612091064,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:17:48.323263"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950652886812955,
+      "current_price": 1.3952499628067017,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:17:50.472259"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 46,
+    "prediction": {
+      "predicted_price": 0.658275713400977,
+      "current_price": 0.656728208065033,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:17:54.497464"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3412936145643481,
+      "current_price": 1.3411476612091064,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:18:00.468022"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 1.395312817115969,
+      "current_price": 1.395359992980957,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:18:08.100848"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 59,
+    "prediction": {
+      "predicted_price": 0.658275713400977,
+      "current_price": 0.656728208065033,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:18:12.412029"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 1.3412936145643481,
+      "current_price": 1.3411476612091064,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:18:19.098022"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3952711773309647,
+      "current_price": 1.395259976387024,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:18:24.970212"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.341262227746853,
+      "current_price": 1.3410038948059082,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:18:30.657861"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 57,
+    "prediction": {
+      "predicted_price": 1.3952064844013536,
+      "current_price": 1.3952100276947021,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:18:36.810190"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3952064844013536,
+      "current_price": 1.3952100276947021,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:18:41.951589"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 56,
+    "prediction": {
+      "predicted_price": 1.1665085935446435,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:18:47.407938"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3951097682348237,
+      "current_price": 1.395169973373413,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:18:53.339501"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 44,
+    "prediction": {
+      "predicted_price": 150.36073101600766,
+      "current_price": 152.77499389648438,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:18:58.562902"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 1.3951780586880835,
+      "current_price": 1.3951799869537354,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:19:04.116192"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3951780586880835,
+      "current_price": 1.3951799869537354,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:19:09.604607"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 36,
+    "prediction": {
+      "predicted_price": 1.395191911016297,
+      "current_price": 1.3951799869537354,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:19:14.854919"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 1.395191911016297,
+      "current_price": 1.3951799869537354,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:19:20.264044"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 0.6582660098447215,
+      "current_price": 0.656728208065033,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:19:24.041092"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 0.6582660098447215,
+      "current_price": 0.656728208065033,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:19:27.851756"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 47,
+    "prediction": {
+      "predicted_price": 0.6582660098447215,
+      "current_price": 0.656728208065033,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:19:31.734387"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 51,
+    "prediction": {
+      "predicted_price": 150.35651908078265,
+      "current_price": 152.7729949951172,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:19:37.325127"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 53,
+    "prediction": {
+      "predicted_price": 0.6582660098447215,
+      "current_price": 0.656728208065033,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:19:41.174287"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 54,
+    "prediction": {
+      "predicted_price": 1.3952289527502253,
+      "current_price": 1.3952300548553467,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:19:47.322596"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 31,
+    "prediction": {
+      "predicted_price": 150.35618495735287,
+      "current_price": 152.78199768066406,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:19:53.160353"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.3951970444019994,
+      "current_price": 1.3951900005340576,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:19:59.005879"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 56,
+    "prediction": {
+      "predicted_price": 1.1665270074190084,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:20:04.704018"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 57,
+    "prediction": {
+      "predicted_price": 1.34143337417137,
+      "current_price": 1.341309666633606,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:20:10.514018"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.34143337417137,
+      "current_price": 1.341309666633606,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:20:15.956981"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950229030364392,
+      "current_price": 1.3952100276947021,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:20:18.377123"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 37,
+    "prediction": {
+      "predicted_price": 1.3413583430597324,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:20:23.616098"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.395279297874498,
+      "current_price": 1.395259976387024,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:20:29.544519"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.395279297874498,
+      "current_price": 1.395259976387024,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:20:34.951375"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3952179797010928,
+      "current_price": 1.3952200412750244,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:20:40.600834"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3952179797010928,
+      "current_price": 1.3952200412750244,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:20:46.241195"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.3413583430597324,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:20:51.439037"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3413583430597324,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:20:57.039334"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.395373034249695,
+      "current_price": 1.395300030708313,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:21:03.137238"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 34,
+    "prediction": {
+      "predicted_price": 1.1665254775834888,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:21:09.189786"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 59,
+    "prediction": {
+      "predicted_price": 1.1665254775834888,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:21:15.327688"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3953625479811986,
+      "current_price": 1.395300030708313,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:21:20.864065"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 30,
+    "prediction": {
+      "predicted_price": 1.3953625479811986,
+      "current_price": 1.395300030708313,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:21:26.104143"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1665432075344853,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:21:31.932976"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3952246645227624,
+      "current_price": 1.3952300548553467,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:21:37.349624"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 46,
+    "prediction": {
+      "predicted_price": 1.1665432075344853,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:21:43.193674"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1665432075344853,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:21:48.024585"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3413397286117166,
+      "current_price": 1.3410218954086304,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:21:53.252554"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3952451636507572,
+      "current_price": 1.3952399492263794,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:21:58.628851"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3952451636507572,
+      "current_price": 1.3952399492263794,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:22:04.218940"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 38,
+    "prediction": {
+      "predicted_price": 1.1665432075344853,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:22:10.196925"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 53,
+    "prediction": {
+      "predicted_price": 1.3413397286117166,
+      "current_price": 1.3410218954086304,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:22:15.800029"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3952039522240176,
+      "current_price": 1.3952100276947021,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:22:21.148788"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950225032248025,
+      "current_price": 1.3952300548553467,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:22:23.367285"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3952039522240176,
+      "current_price": 1.3952100276947021,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:22:29.273099"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 57,
+    "prediction": {
+      "predicted_price": 0.6582792743612379,
+      "current_price": 0.6565988063812256,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:22:33.045992"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 44,
+    "prediction": {
+      "predicted_price": 1.3413825709499627,
+      "current_price": 1.3410578966140747,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:22:38.266968"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3951003589085094,
+      "current_price": 1.3951599597930908,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:22:43.844580"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3951003589085094,
+      "current_price": 1.3951599597930908,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:22:49.112263"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 1.3949864442903188,
+      "current_price": 1.3948999643325806,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:22:54.660731"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 0.6582792743612379,
+      "current_price": 0.6565988063812256,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:22:58.407535"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 54,
+    "prediction": {
+      "predicted_price": 1.1665182387649067,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:23:03.871445"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1665182387649067,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:23:09.434440"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 1.395024882554037,
+      "current_price": 1.3951300382614136,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:23:14.749267"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 55,
+    "prediction": {
+      "predicted_price": 0.6582792743612379,
+      "current_price": 0.6565988063812256,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:23:18.678996"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 1.1664839064956654,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:23:24.645489"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 0.6582792743612379,
+      "current_price": 0.6565988063812256,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:23:28.715166"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 30,
+    "prediction": {
+      "predicted_price": 1.3413921839870722,
+      "current_price": 1.3412736654281616,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:23:34.404535"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 31,
+    "prediction": {
+      "predicted_price": 1.3413921839870722,
+      "current_price": 1.3412736654281616,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:23:40.154326"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3951149654534427,
+      "current_price": 1.395169973373413,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:23:46.073149"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 1.3951149654534427,
+      "current_price": 1.395169973373413,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:23:51.614038"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 57,
+    "prediction": {
+      "predicted_price": 150.35033770008275,
+      "current_price": 152.76400756835938,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:23:57.287747"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 48,
+    "prediction": {
+      "predicted_price": 1.1664839064956654,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:24:02.986895"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1664839064956654,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:24:09.010768"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3413921839870722,
+      "current_price": 1.3412736654281616,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:24:15.036619"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 44,
+    "prediction": {
+      "predicted_price": 1.3413921839870722,
+      "current_price": 1.3412736654281616,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:24:20.444794"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 38,
+    "prediction": {
+      "predicted_price": 0.6582793205015328,
+      "current_price": 0.656728208065033,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:24:24.421330"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 1.3413394879485026,
+      "current_price": 1.3411476612091064,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:24:30.460320"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 35,
+    "prediction": {
+      "predicted_price": 1.395180622094783,
+      "current_price": 1.3951799869537354,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:24:36.330419"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 36,
+    "prediction": {
+      "predicted_price": 1.3413394879485026,
+      "current_price": 1.3411476612091064,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:24:42.071261"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 150.35042935782587,
+      "current_price": 152.77699279785156,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:24:47.756423"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 46,
+    "prediction": {
+      "predicted_price": 1.3413394879485026,
+      "current_price": 1.3411476612091064,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:24:53.129445"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1665464594600687,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:24:58.951355"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 46,
+    "prediction": {
+      "predicted_price": 1.1665464594600687,
+      "current_price": 1.16225004196167,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:25:04.404398"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 59,
+    "prediction": {
+      "predicted_price": 150.35045294092015,
+      "current_price": 152.781005859375,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:25:09.844513"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 52,
+    "prediction": {
+      "predicted_price": 1.3951952706496393,
+      "current_price": 1.3951799869537354,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:25:15.335300"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 34,
+    "prediction": {
+      "predicted_price": 150.34924557304376,
+      "current_price": 152.7969970703125,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:25:20.923183"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 1.3413173501017641,
+      "current_price": 1.3411117792129517,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:25:27.536312"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 1.16659930189829,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:25:33.392512"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 150.34924557304376,
+      "current_price": 152.79600524902344,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:25:38.656220"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 1.3952018784322828,
+      "current_price": 1.3951900005340576,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:25:44.714411"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 59,
+    "prediction": {
+      "predicted_price": 1.3952018784322828,
+      "current_price": 1.3951900005340576,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:25:50.393698"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3952842435832407,
+      "current_price": 1.395259976387024,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:25:56.263368"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3952842435832407,
+      "current_price": 1.395259976387024,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:26:01.512459"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3950655398386147,
+      "current_price": 1.3950999975204468,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:26:07.378804"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3950655398386147,
+      "current_price": 1.3950999975204468,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:26:13.100063"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3949622116008988,
+      "current_price": 1.3949999809265137,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:26:18.878682"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 53,
+    "prediction": {
+      "predicted_price": 1.3949622116008988,
+      "current_price": 1.3949999809265137,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:26:25.056113"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3952091954218175,
+      "current_price": 1.3952300548553467,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:26:31.138918"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3413069461628175,
+      "current_price": 1.3411476612091064,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:26:36.278832"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.395252028459084,
+      "current_price": 1.3952499628067017,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:26:42.028627"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 49,
+    "prediction": {
+      "predicted_price": 1.395252028459084,
+      "current_price": 1.3952499628067017,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:26:47.569884"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.395264073482917,
+      "current_price": 1.395259976387024,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:26:53.001609"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 38,
+    "prediction": {
+      "predicted_price": 0.6582819772317771,
+      "current_price": 0.6566850543022156,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:26:56.892540"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3413069461628175,
+      "current_price": 1.3411476612091064,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:27:02.791554"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 31,
+    "prediction": {
+      "predicted_price": 1.3413069461628175,
+      "current_price": 1.3411476612091064,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:27:09.015651"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3953627178057777,
+      "current_price": 1.3952900171279907,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:27:14.840375"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 44,
+    "prediction": {
+      "predicted_price": 1.1666105036156043,
+      "current_price": 1.1621150970458984,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:27:21.422672"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3953205070896078,
+      "current_price": 1.3952699899673462,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:27:27.036060"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3953205070896078,
+      "current_price": 1.3952699899673462,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:27:32.656588"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 57,
+    "prediction": {
+      "predicted_price": 1.166597152264818,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:27:38.288120"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 48,
+    "prediction": {
+      "predicted_price": 1.166597152264818,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:27:44.149747"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3953205070896078,
+      "current_price": 1.3952699899673462,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:27:51.036223"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 54,
+    "prediction": {
+      "predicted_price": 1.166597152264818,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:27:56.585670"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 31,
+    "prediction": {
+      "predicted_price": 1.3952232197364256,
+      "current_price": 1.3952399492263794,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:28:02.172083"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3952232197364256,
+      "current_price": 1.3952399492263794,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:28:08.388735"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 35,
+    "prediction": {
+      "predicted_price": 150.3572498841058,
+      "current_price": 152.88099670410156,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:28:14.112949"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950229030364392,
+      "current_price": 1.3952100276947021,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:28:16.260470"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 37,
+    "prediction": {
+      "predicted_price": 1.166597152264818,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:28:21.970761"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 31,
+    "prediction": {
+      "predicted_price": 1.341260705200367,
+      "current_price": 1.3409498929977417,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:28:27.870930"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950229030364392,
+      "current_price": 1.3952100276947021,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:28:29.996509"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 56,
+    "prediction": {
+      "predicted_price": 0.658294920145401,
+      "current_price": 0.656728208065033,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:28:34.332079"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 56,
+    "prediction": {
+      "predicted_price": 150.3572498841058,
+      "current_price": 152.88699340820312,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:28:40.011794"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3952047067582172,
+      "current_price": 1.3952100276947021,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:28:46.048152"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 34,
+    "prediction": {
+      "predicted_price": 1.3952047067582172,
+      "current_price": 1.3952100276947021,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:28:51.980000"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 1.341260705200367,
+      "current_price": 1.3409498929977417,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:28:58.043571"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1665968186725224,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:29:03.707292"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 36,
+    "prediction": {
+      "predicted_price": 1.341260705200367,
+      "current_price": 1.3409498929977417,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:29:09.897758"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 42,
+    "prediction": {
+      "predicted_price": 1.341260705200367,
+      "current_price": 1.3409498929977417,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:29:15.205355"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 30,
+    "prediction": {
+      "predicted_price": 1.341260705200367,
+      "current_price": 1.3409498929977417,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:29:21.010506"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1665694248281298,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:29:27.358098"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3952248597355084,
+      "current_price": 1.3952300548553467,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:29:34.489318"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 1.1665694248281298,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:29:41.361060"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3950864156535352,
+      "current_price": 1.3953100442886353,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:29:43.999258"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 32,
+    "prediction": {
+      "predicted_price": 1.1665694248281298,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:29:52.314393"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 50,
+    "prediction": {
+      "predicted_price": 150.35649068514502,
+      "current_price": 152.88800048828125,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:29:59.784565"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "15m",
+    "prediction_minutes": 60,
+    "prediction": {
+      "predicted_price": 1.3948906759002386,
+      "current_price": 1.3947999477386475,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:30:02.273477"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 0.6583159227545065,
+      "current_price": 0.6566850543022156,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:30:07.274515"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 33,
+    "prediction": {
+      "predicted_price": 1.3952472379067078,
+      "current_price": 1.395259976387024,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:30:12.685180"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1665694248281298,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:30:18.370421"
+  },
+  {
+    "pair": "AUDUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 0.6583159227545065,
+      "current_price": 0.6566850543022156,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:30:22.042698"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 36,
+    "prediction": {
+      "predicted_price": 1.1665694248281298,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:30:27.586053"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 58,
+    "prediction": {
+      "predicted_price": 1.3953810082486018,
+      "current_price": 1.3953499794006348,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:30:33.694997"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 41,
+    "prediction": {
+      "predicted_price": 1.3953810082486018,
+      "current_price": 1.3953499794006348,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:30:39.243622"
+  },
+  {
+    "pair": "GBPUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 40,
+    "prediction": {
+      "predicted_price": 1.3413674770949942,
+      "current_price": 1.3412556648254395,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:30:44.782150"
+  },
+  {
+    "pair": "USDCAD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 34,
+    "prediction": {
+      "predicted_price": 1.3953810082486018,
+      "current_price": 1.3953499794006348,
+      "signal": "HOLD"
+    },
+    "timestamp": "2025-10-08T12:30:50.130155"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 31,
+    "prediction": {
+      "predicted_price": 1.1664842070293802,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:30:56.569861"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 39,
+    "prediction": {
+      "predicted_price": 150.35784299705136,
+      "current_price": 152.88699340820312,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:31:02.211673"
+  },
+  {
+    "pair": "USDJPY=X",
+    "timeframe": "1m",
+    "prediction_minutes": 32,
+    "prediction": {
+      "predicted_price": 150.35784299705136,
+      "current_price": 152.88699340820312,
+      "signal": "SELL"
+    },
+    "timestamp": "2025-10-08T12:31:07.702779"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 45,
+    "prediction": {
+      "predicted_price": 1.1664842070293802,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:31:13.404879"
+  },
+  {
+    "pair": "EURUSD=X",
+    "timeframe": "1m",
+    "prediction_minutes": 38,
+    "prediction": {
+      "predicted_price": 1.1664842070293802,
+      "current_price": 1.1619800329208374,
+      "signal": "BUY"
+    },
+    "timestamp": "2025-10-08T12:31:19.346442"
+  },
